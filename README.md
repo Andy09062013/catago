@@ -20,7 +20,7 @@
 | Sidewalk Vendor | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/sidewalk-vendor.zip) |
 | Spotless: Eight Floors | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/spotless-eight-floors.zip) |
 | TAG | Invite-only online | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/TAG-Singleplayer.zip) |
-| The Legend of Bee | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/the-legend-of-bee.zip) |
+| The Legend of Bee | Abandoned | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/the-legend-of-bee.zip) |
 | Tile Forge | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/tile-forge.zip) |
 | Wash Bay | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/wash-bay.zip) |
 | World Atlas | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/world-atlas.zip) |
