@@ -9,7 +9,7 @@
 | Dungeon Cards Multiplayer | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/dungeon-cards-multiplayer.zip) |
 | Gravline | Abandoned · test copy | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/Gravline.zip) |
 | Gravity Tunnel | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/gravity-tunnel.zip) |
-| Greyline | Online | [Play](https://game-production-0587ac3d.up.railway.app/) · [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/greyline.zip) |
+| Greyline | Online | [Play](https://game-production-0587ac3d.up.railway.app/) |
 | Hex Tides | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/hex-tides.zip) |
 | Hollow Crown | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/hollow-crown.zip) |
 | Impossible Fishing | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/impossiblefishing.zip) |
@@ -19,7 +19,7 @@
 | Shutters | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/shutters.zip) |
 | Sidewalk Vendor | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/sidewalk-vendor.zip) |
 | Spotless: Eight Floors | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/spotless-eight-floors.zip) |
-| TAG | Invite-only online | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/TAG-Singleplayer.zip) |
+| TAG | Invite-only online | Private play link |
 | The Legend of Bee | Abandoned | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/the-legend-of-bee.zip) |
 | Tile Forge | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/tile-forge.zip) |
 | Wash Bay | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/wash-bay.zip) |
