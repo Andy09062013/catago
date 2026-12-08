@@ -19,7 +19,7 @@
 | Shutters | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/shutters.zip) |
 | Sidewalk Vendor | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/sidewalk-vendor.zip) |
 | Spotless: Eight Floors | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/spotless-eight-floors.zip) |
-| TAG | Invite-only online | Private play link |
+| TAG | Invite-only online | [Play](https://cold-call-tag-production-4f0eaf61.up.railway.app/) |
 | The Legend of Bee | Abandoned | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/the-legend-of-bee.zip) |
 | Tile Forge | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/tile-forge.zip) |
 | Wash Bay | File only | [Download ZIP](https://github.com/Andy09062013/catago/raw/refs/heads/main/downloads/wash-bay.zip) |
